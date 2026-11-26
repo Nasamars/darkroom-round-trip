@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+dist/
+*.app.zip
+.DS_Store
+tmp/
+*.log
+
+# The /.kiro directory must always be committed (Kiroween rules).
+!.kiro/
+!.kiro/**
+
+# Drill photos made by scripts/make-drill-photos.sh (throwaway, never real photos)
+drill/

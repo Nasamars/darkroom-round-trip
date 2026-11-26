@@ -1,0 +1,42 @@
+# SwiftPM / Xcode build products
+.build/
+.swiftpm/
+Package.resolved.orig
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+*.xcuserstate
+
+# App bundles and release artifacts produced by build scripts
+dist/
+*.app.zip
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Local scratch, logs, and drill data (never commit real photo paths or personal data)
+tmp/
+*.log
+config/projects/*.json
+!config/projects/example.json
+
+# Editors
+.vscode/
+.idea/
+
+# IMPORTANT: the /.kiro directory MUST be committed (Kiroween rules).
+# Do not add .kiro or any of its subpaths to this file.
+!.kiro/
+!.kiro/**
