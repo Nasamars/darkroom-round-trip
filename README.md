@@ -58,7 +58,8 @@ cd DarkroomRoundTrip && zsh scripts/baseline.sh
 zsh scripts/build-app.sh
 ```
 
-367 tests, all green (RoundTripKit 79 + app 288).
+383 tests, all green (RoundTripKit 79 + app 304; full baseline re-run
+2026-11-27: 383 executed, 0 failures).
 
 ## Verification
 
@@ -67,7 +68,8 @@ Beyond the test baseline, the complete loop — import, stack-first culling,
 package, recovery after deleting / moving the source folder, corrupt
 manifest self-healing, date-based export, kill-and-reopen recovery — was
 run hands-on in the real GUI, with SHA-256 fingerprints of all originals
-identical before and after.
+identical before and after — most recently on 2026-11-27 with Sony ARW
+files (the run shown in the demo video).
 
 ## License
 
