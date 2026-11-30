@@ -8,7 +8,7 @@ Standalone macOS app for the [Kiroween 2026](https://kiroween.devpost.com/) entr
 - **Packaging:** `zsh scripts/build-app.sh` produces `dist/DarkroomRoundTrip.app` (ad-hoc signed, not notarized).
 - **Hand-verified in the GUI:** a drill recorded on 2026-11-13 covered the features of steps 1–18 (import, culling, check-out to Preview, edit, automatic reclaim, comparison, review approval, export by date, restart recovery), with a real DNG. The originals were verified untouched by SHA-256 before and after.
 - **Not run in the GUI:** everything from step 20 on (stacks, two-engine review, share page, opening existing tasks, freeze and revisions, the requirement panel, moving rejects to the Trash). These features are covered by unit and integration tests only. The hand checks still needed are listed in [验收核对与总验证清单.md](验收核对与总验证清单.md).
-- A Chinese user manual is in [使用说明书.md](使用说明书.md). It describes only behavior that has been verified, and says how.
+- A Chinese user manual is in [使用说明书.md](使用说明书.md), with an English translation in [UserManual_EN.md](UserManual_EN.md); the acceptance checklist [验收核对与总验证清单.md](验收核对与总验证清单.md) is translated as [AcceptanceChecklist_EN.md](AcceptanceChecklist_EN.md). They describe only behavior that has been verified, and say how.
 
 ## How to build, test and package
 
